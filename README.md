@@ -1,4 +1,4 @@
-# Praca-Inzynierksa-Skrypty
+# Praca-Inzynierska-Skrypty
 Repozytorium zawiera wszystkie wyagane pliki do trenowania i tesowania (inferencja) sieci.
 
 # Dane do pobrania:
